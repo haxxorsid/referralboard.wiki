@@ -1,5 +1,4 @@
-The User Registration screen uses the /register API.
-The “First Name” textbox should use the first_name field value from the GET response payload.
+The User Registration screen uses the /register API.  The “First Name” textbox should use the first_name field value from the GET response payload.
 The “Last Name” textbox should use the last_name field value from the GET response payload.
 The “Current Location” textbox should use the current_loaction field value from the GET response payload.
 The “Current Company Name” textbox should use the current_company_name field value from the GET response payload.
