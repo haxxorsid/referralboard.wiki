@@ -2,7 +2,7 @@
 * The Edit User screen uses the `http://localhost:3000/edit-profile` API.
 ***
  ## Navbar
-* The Home in the navbar directs to the home screen using the `http://localhost:3000/` API. 
+* The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API. 
 * The Requests in the navbar directs to the home screen using the `http://localhost:3000/posts` API. 
 * The Edit Profile in the navbar directs to the edit profile screen using the `http://localhost:3000/edit-profile` API. 
 * The Posts in the navbar directs to the creation of posts screen using the `http://localhost:3000/create-post` API.  
@@ -18,5 +18,7 @@
 * The “Years of Experience” textbox should use the `years_of_experience_id` field value from the GET response payload.  
 * The “Email Address” textbox should use the `email` field value from the GET response payload.  
 * The “Password” textbox should use the `password_hash` field value from the GET response payload.
+
+***
 
 * These are mock-up screens, and after clicking Save Changes the above fields call PUT API. 
