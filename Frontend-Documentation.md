@@ -57,13 +57,17 @@ http://localhost:3000/edit-profile
 ***
 #### Navbar
 Home 
-* The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API.  
+* The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API. 
+ 
 Requests 
 * in the navbar are direct to the home screen using the `http://localhost:3000/posts` API.  
+
 Edit Profile 
-*in the navbar directs to the edit profile screen using the `http://localhost:3000/edit-profile` API.  
+* in the navbar directs to the edit profile screen using the `http://localhost:3000/edit-profile` API.  
+
 Posts 
-*in the navbar direct to the creation of posts screen using the `http://localhost:3000/create-post` API.  
+* in the navbar direct to the creation of posts screen using the `http://localhost:3000/create-post` API.  
+
 Logout
 * in the navbar directs to the login screen using the `http://localhost:3000/login` API. 
 
