@@ -26,6 +26,7 @@ If the user forgot the password then he can use `Forgot Password` to reset the a
 #### On successful Registration
 On successful registration, the user is redirected to the user profile page. On failure, the user is redirected to the registration form.
 
+---
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 ### Login Page Screen
@@ -45,6 +46,7 @@ The form will support validation of the frontend which is used to check for empt
 #### Not a registered user?
 If the user is not registered then, they can proceed to the registration form using `Register?` Button which redirects to `/register API`. 
 
+---
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 ### Edit Profile Screen
