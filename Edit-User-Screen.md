@@ -1,3 +1,4 @@
+![](https://github.com/haxxorsid/referralboard/blob/main/images/edit_profile.png)
 The Edit User screen uses the /edit-user API.  
 The Home in the navbar directs to the home screen using the / API. 
 The Requests in the navbar directs to the home screen using the /posts API. 
