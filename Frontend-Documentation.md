@@ -18,7 +18,7 @@ All the fields are compulsory and `Email Address` is a unique text field and eac
  
 The form will support validation of the frontend which is used to check for empty fields and wrong input (like email address validation). User is prompted about failed validation while filling out the form.
 
-#### If User is already an existing user
+#### Existing user
 If the user is already registered then, they can proceed to the login form using `Back to login?` which redirects to `/login API`. 
 
 #### How to reset password?
