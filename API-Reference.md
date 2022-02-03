@@ -130,16 +130,16 @@ Returns the JSON object of the newly added User.
 Updates a user details based on the user id filter.
 #### Parameters
 - userId: integer
-- firstName: string (optional)
- - lastName: string (optional)
- - currentLocation: string (optional)
- - currentCompanyId: integer (optional)
- - currentCompanyName: string (optional)
- - currentPosition: string (optional)
- - school: string (optional)
- - yearsOfExperienceId: integer (optional)
- - email: string (optional)
- - password: string (optional)
+- firstName: string
+ - lastName: string
+ - currentLocation: string
+ - currentCompanyId: integer
+ - currentCompanyName: string
+ - currentPosition: string
+ - school: string
+ - yearsOfExperienceId: integer
+ - email: string
+ - password: string
 > POST /api/users/newuser
 ```
 curl -d "{\"userId\":1\"firstName\": \"dummy_firstName\",\"lastName\":\"dummy_lastName\",\"currentLocation\":\"dummy_location\", \"currentComapnyId\":1, \"currentCompanyName\":\"dummy_company\",\"school\":\"dummy_school\", \"yearsOfExperience\":1, \"email\":\"dummyEmail@email.com\", \"password\":\"dummypassword\"}" 
