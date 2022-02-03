@@ -162,8 +162,8 @@ Returns the JSON object of the updated User.
 	}
 ```
 
-### Retrive all Posts
-Retrives all the posts from the database
+### Retrieve all Posts
+Retrieves all the posts from the database
 #### Parameter
 none
 > GET /api/posts
