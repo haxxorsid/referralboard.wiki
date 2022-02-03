@@ -1,6 +1,6 @@
 ## Frontend Documentation
 
-### Registrations page
+### Registrations page Screen
 ![](https://github.com/haxxorsid/referralboard/blob/main/images/user_registration.png)
 The User Registration screen uses the /register API.  
 The “First Name” textbox should use the first_name field value.  
@@ -16,7 +16,7 @@ The “Password” textbox should use the password_hash field value from the GET
 The back-to-login hyperlink will redirect to the /login API.
 These are mock-up screens, after clicking on Register it will call the respective POST API.
 
-### Edit Profile
+### Edit Profile Screen
 ![](https://github.com/haxxorsid/referralboard/blob/main/images/edit_profile.png)
 * The Edit User screen uses the `http://localhost:3000/edit-profile` API.
 ***
