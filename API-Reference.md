@@ -39,7 +39,7 @@ Returns a JSON array of JSON objects for all the users in the database.
 ```
 
 ### Retrieve a User based on Id
-Retrives a user details based on the filter user Id
+Retrieves a user details based on the filter user Id
 #### Parameters
 none
 > GET /api/users/id/:id
@@ -64,7 +64,7 @@ Returns a JSON object of the user based on the user id.
 	}
 ```
 ### Retrieve a User based on Email Id
-Retrives a user details based on the filter user email id
+Retrieves a user details based on the filter user email id
 #### Parameters
 none
 > GET /api/users/email/:email
