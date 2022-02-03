@@ -56,13 +56,16 @@ http://localhost:3000/edit-profile
 
 ***
 #### Navbar
-* Home 
-- The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API. 
-* Requests 
-- in the navbar are direct to the home screen using the `http://localhost:3000/posts` API. 
-* The Edit Profile in the navbar directs to the edit profile screen using the `http://localhost:3000/edit-profile` API. 
-* The Posts in the navbar direct to the creation of posts screen using the `http://localhost:3000/create-post` API.  
-* The Logout in the navbar directs to the login screen using the `http://localhost:3000/login` API. 
+Home 
+* The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API. 
+Requests 
+* in the navbar are direct to the home screen using the `http://localhost:3000/posts` API. 
+Edit Profile 
+*in the navbar directs to the edit profile screen using the `http://localhost:3000/edit-profile` API. 
+Posts 
+*in the navbar direct to the creation of posts screen using the `http://localhost:3000/create-post` API.  
+Logout
+* in the navbar directs to the login screen using the `http://localhost:3000/login` API. 
 
 #### Edit Profile Form
 * The “First Name” textbox should use the `first_name` field value from the GET response payload.  
