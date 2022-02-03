@@ -18,10 +18,10 @@ All the fields are compulsory and `Email Address` is a unique text field and eac
  
 The form will support validation of the frontend which is used to check for empty fields and wrong input (like email address validation). User is prompted about failed validation while filling out the form.
 
-#### Existing user
+#### Already a user?
 If the user is already registered then, they can proceed to the login form using `Back to login?` which redirects to `/login API`. 
 
-#### How to reset password?
+#### Forgot password?
 If the user forgot the password then he can use `Forgot Password` to reset the account password.
 #### On successful Registration
 On successful registration, the user is redirected to the user profile page. On failure, the user is redirected to the registration form.
@@ -29,7 +29,10 @@ On successful registration, the user is redirected to the user profile page. On 
 
 ### Edit Profile Screen
 ![](https://github.com/haxxorsid/referralboard/blob/main/images/edit_profile.png)
-* The Edit User screen uses the `http://localhost:3000/edit-profile` API.
+* The Edit User screen uses the 
+```
+http://localhost:3000/edit-profile
+``` API.
 ***
 #### Navbar
 * The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API. 
