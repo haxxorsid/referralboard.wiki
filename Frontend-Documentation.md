@@ -49,14 +49,17 @@ If the user is not registered then, they can proceed to the registration form us
 
 ### Edit Profile Screen
 ![](https://github.com/haxxorsid/referralboard/blob/main/images/edit_profile.png)
-* The Edit User screen uses the 
+* The API that edit user screen uses is 
 ```
 http://localhost:3000/edit-profile
-``` API.
+``` 
+
 ***
 #### Navbar
-* The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API. 
-* The Requests in the navbar are direct to the home screen using the `http://localhost:3000/posts` API. 
+* Home 
+- The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API. 
+* Requests 
+- in the navbar are direct to the home screen using the `http://localhost:3000/posts` API. 
 * The Edit Profile in the navbar directs to the edit profile screen using the `http://localhost:3000/edit-profile` API. 
 * The Posts in the navbar direct to the creation of posts screen using the `http://localhost:3000/create-post` API.  
 * The Logout in the navbar directs to the login screen using the `http://localhost:3000/login` API. 
