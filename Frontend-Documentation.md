@@ -26,7 +26,6 @@ If the user forgot the password then he can use `Forgot Password` to reset the a
 #### On successful Registration
 On successful registration, the user is redirected to the user profile page. On failure, the user is redirected to the registration form.
 
----
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 ### Login Page Screen
@@ -46,7 +45,6 @@ The form will support validation of the frontend which is used to check for empt
 #### Not a registered user?
 If the user is not registered then, they can proceed to the registration form using `Register?` Button which redirects to `/register API`. 
 
----
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 ### Edit Profile Screen
@@ -59,11 +57,11 @@ http://localhost:3000/edit-profile
 ***
 #### Navbar
 Home 
-* The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API. 
+* The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API.  
 Requests 
-* in the navbar are direct to the home screen using the `http://localhost:3000/posts` API. 
+* in the navbar are direct to the home screen using the `http://localhost:3000/posts` API.  
 Edit Profile 
-*in the navbar directs to the edit profile screen using the `http://localhost:3000/edit-profile` API. 
+*in the navbar directs to the edit profile screen using the `http://localhost:3000/edit-profile` API.  
 Posts 
 *in the navbar direct to the creation of posts screen using the `http://localhost:3000/create-post` API.  
 Logout
