@@ -21,7 +21,7 @@ The form will support validation of the frontend which is used to check for empt
 #### If User is already an existing user
 If the user is already registered then, they can proceed to the login form using `Back to login?` which redirects to `/login API`. 
 
-#### How to reset password
+#### How to reset password?
 If the user forgot the password then he can use `Forgot Password` to reset the account password.
 #### On successful Registration
 On successful registration, the user is redirected to the user profile page. On failure, the user is redirected to the registration form.
