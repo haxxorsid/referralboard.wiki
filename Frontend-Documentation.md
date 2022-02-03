@@ -29,7 +29,7 @@ On successful registration, the user is redirected to the user profile page. On 
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 ### Login Page Screen
-![](https://github.com/haxxorsid/referralboard/blob/main/images/user_login)
+![](https://github.com/haxxorsid/referralboard/blob/main/images/user_login.png)
 #### Login form
 The Login page will enable the user to login to their account by entering the following details :
 
