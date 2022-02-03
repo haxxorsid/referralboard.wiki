@@ -1,3 +1,4 @@
+
 ## API Reference
 The Referral board API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). Our API has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
 
@@ -185,4 +186,48 @@ Returns a JSON array containing all the JSON objects for posts available in the 
         "createdAt": "2022-02-02T22:13:47.894901-05:00"
     }
 ]
+```
+### Retrieve Post by Post Id
+Retrieves a post based on the post id filter
+#### Parameters
+none
+> GET /api/posts/id/:id
+```
+curl http://localhost:5555/api/posts/id/:id
+```
+#### Response
+Returns the JSON object for the post based on the post id
+```
+{
+	"postId": 1,
+	"userId": 1,
+	"targetCompanyId": 2,
+	"targetPosition": "Software Engineer",
+	"message": "Message 1",
+	"resume": "Resume 1",
+	"jobLink": "https://www.companyb.com/jobid/123",
+	"createdAt": "2022-02-02T22:13:47.894901-05:00"
+}
+```
+### Delete a Post
+Deletes a post from database based on the post id filter
+#### Parameters
+none
+> DELETE /api/posts/:id
+```
+curl -X DELETE http://localhost:5555/api/posts/:id
+```
+#### Response
+Returns the JSON object for the deleted post based on post id.
+```
+{
+	"postId": 1,
+	"userId": 1,
+	"targetCompanyId": 2,
+	"targetPosition": "Software Engineer",
+	"message": "Message 1",
+	"resume": "Resume 1",
+	"jobLink": "https://www.companyb.com/jobid/123",
+	"createdAt": "2022-02-02T22:13:47.894901-05:00"
+}
 ```
