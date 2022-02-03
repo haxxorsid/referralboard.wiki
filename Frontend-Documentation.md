@@ -95,3 +95,18 @@ Logout
 
 ### Home Page Screen
 ![Registration_form_image](https://github.com/haxxorsid/referralboard/blob/main/images/user_home.png)
+
+If the user has any previous posts requesting referral then these posts will be displayed to the user on the Home Page after he logins.
+
+### Previous Post Form 
+Following information related to previous posts will be displayed on the Home Page
+
+ - Target Position with Company Name
+ - Name
+ - Email
+ - Current Location
+ - Years of Experience
+ - School
+ - Job Id
+ - Message from you
+ - Download Resume Button
