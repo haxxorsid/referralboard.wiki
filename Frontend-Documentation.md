@@ -55,11 +55,23 @@ If the user is not registered then, they can proceed to the registration form us
 ```
 http://localhost:3000/edit-profile
 ``` 
+#### Edit Profile Form
+* The “First Name” textbox should use the `first_name` field value from the GET response payload.  
+* The “Last Name” textbox should use the `last_name` field value from the GET response payload.  
+* The “Current Location” textbox should use the `current_loaction` field value from the GET response payload.  
+* The “Current Company Name” textbox should use the `current_company_name` field value from the GET response payload.  
+* The “Current Position Title” textbox should use the `current_position` field value from the GET response payload.  
+* The “School” textbox should use the `school` field value from the GET response payload.  
+* The “Years of Experience” textbox should use the `years_of_experience_id` field value from the GET response payload.  
+* The “Email Address” textbox should use the `email` field value from the GET response payload.  
+* The “Password” textbox should use the `password_hash` field value from the GET response payload.
 
 ***
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 #### Navbar
+![](https://github.com/haxxorsid/referralboard/blob/main/images/navbar.png)
+
 Home 
 * The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API. 
  
@@ -74,21 +86,6 @@ Posts
 
 Logout
 * in the navbar directs to the login screen using the `http://localhost:3000/login` API. 
-
-#### Edit Profile Form
-* The “First Name” textbox should use the `first_name` field value from the GET response payload.  
-* The “Last Name” textbox should use the `last_name` field value from the GET response payload.  
-* The “Current Location” textbox should use the `current_loaction` field value from the GET response payload.  
-* The “Current Company Name” textbox should use the `current_company_name` field value from the GET response payload.  
-* The “Current Position Title” textbox should use the `current_position` field value from the GET response payload.  
-* The “School” textbox should use the `school` field value from the GET response payload.  
-* The “Years of Experience” textbox should use the `years_of_experience_id` field value from the GET response payload.  
-* The “Email Address” textbox should use the `email` field value from the GET response payload.  
-* The “Password” textbox should use the `password_hash` field value from the GET response payload.
-
-***
-
-* These are mock-up screens, and after clicking Save Changes the above fields call PUT API. 
 
 ***
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
@@ -112,3 +109,9 @@ Following information related to previous posts will be displayed on the Home Pa
  - Download Resume Button
 
 The user will be able to delete the post, if the user no longer wants that referral. 
+
+***
+[comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
+
+* These are mock-up screens, and after clicking Save Changes the above fields call PUT API. 
+* The UI/UX aspect of the front-end will be updated in later sprints
