@@ -90,3 +90,8 @@ Logout
 
 * These are mock-up screens, and after clicking Save Changes the above fields call PUT API. 
 
+***
+[comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
+
+### Home Page Screen
+![Registration_form_image](https://github.com/haxxorsid/referralboard/blob/main/images/user_home.png)
