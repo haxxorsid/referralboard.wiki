@@ -8,3 +8,5 @@ The “School” textbox should use the school field value from the GET response
 The “Years of Experience” textbox should use the years_of_experience_id field value from the GET response payload.
 The “Email Address” textbox should use the email field value from the GET response payload.
 The “Password” textbox should use the password_hash field value from the GET response payload.
+
+These are mock-up screens, after clicking on Register it will call the respective POST API.
