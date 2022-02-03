@@ -7,7 +7,7 @@ The “Current Company Name” textbox should use the current_company_name field
 The “Current Position Title” textbox should use the current_position field value from the GET response payload.  
 The “School” textbox should use the school field value from the GET response payload.  
 The “Years of Experience” textbox should use the years_of_experience_id field value from the GET response payload.  
-The “Email Address” textbox should use the email field value![](https://github.com/haxxorsid/referralboard/blob/main/images/user_registration.png) from the GET response payload.  
+The “Email Address” textbox should use the email field value from the GET response payload.  
 The “Password” textbox should use the password_hash field value from the GET response payload.
 
 The back-to-login hyperlink will redirect to the /login API.
