@@ -1,4 +1,4 @@
-### Registrations page Screen
+### Registration page Screen
 ![Registration_form_image](https://github.com/haxxorsid/referralboard/blob/main/images/user_registration.png)
 #### Registration form
 The Registration page take user to a HTML form for registering a new user in the system which has following fields:
@@ -14,7 +14,7 @@ The Registration page take user to a HTML form for registering a new user in the
 
 All the fields are compulsory and `Email Address` is a unique text field and each user should have a unique organizational email address.
 
- The form response is used as a request payload for `/register API` when the user clicks the `REGISTER` button. 
+The form response is used as a request payload for `/register API` when the user clicks the `REGISTER` button. 
  
 The form will support validation of the frontend which is used to check for empty fields and wrong input (like email address validation). User is prompted about failed validation while filling out the form.
 
@@ -26,6 +26,26 @@ If the user forgot the password then he can use `Forgot Password` to reset the a
 #### On successful Registration
 On successful registration, the user is redirected to the user profile page. On failure, the user is redirected to the registration form.
 
+[comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
+
+### Login Page Screen
+![](https://github.com/haxxorsid/referralboard/blob/main/images/user_login)
+#### Login form
+The Login page will enable the user to login to their account by entering the following details :
+
+ - Email (String)
+ - Password (String)
+
+All the fields are mandatory and the user has to be registered to be able to login.
+
+The form response is used as a request payload for `/login API` when the user clicks the `LOGIN` button. 
+ 
+The form will support validation of the frontend which is used to check for empty fields and wrong input (like email address validation). User is prompted about failed validation while filling out the form.
+
+#### Not a registered user?
+If the user is not registered then, they can proceed to the registration form using `Register?` Button which redirects to `/register API`. 
+
+[comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 ### Edit Profile Screen
 ![](https://github.com/haxxorsid/referralboard/blob/main/images/edit_profile.png)
