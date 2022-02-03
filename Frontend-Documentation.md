@@ -96,7 +96,7 @@ Logout
 ### Home Page Screen
 ![Registration_form_image](https://github.com/haxxorsid/referralboard/blob/main/images/user_home.png)
 
-If the user has any previous posts requesting referral then these posts will be displayed to the user on the Home Page after he logins.
+If the user has any previous posts requesting referral then these posts will be displayed to the user on the Home Page after the user logins.
 
 ### Previous Post Form 
 Following information related to previous posts will be displayed on the Home Page
@@ -110,3 +110,5 @@ Following information related to previous posts will be displayed on the Home Pa
  - Job Id
  - Message from you
  - Download Resume Button
+
+The user will be able to delete the post, if the user no longer wants that referral. 
