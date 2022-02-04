@@ -3,6 +3,21 @@ We are using `app` schema in a Postgres database to keep our objects.
 
 ## Tables
 
+### Companies
+Name: `companies`
+| Key | Column Name            | Type            | Constraint Name     | References (if a FK)? |
+|-----|------------------------|-----------------|---------------------|-----------------------|
+| PK  | companies_id           | bigint sequence | companies_pkey      |                       |
+|     | name                   | text            |                     |                       |
+|     | domain                 | text            |                     |                       |
+
+### Years of experiences
+Name: `years_of_experiences`
+| Key | Column Name                  | Type            | Constraint Name               | References (if a FK)? |
+|-----|------------------------------|-----------------|-------------------------------|-----------------------|
+| PK  | years_of_experience_id       | bigint sequence | years_of_experiencs_pkey      |                       |
+|     | description                  | text            |                               |                       |
+
 ### Users
 Name: `users`
 | Key | Column Name            | Type            | Constraint Name | References (if a FK)? |
@@ -18,3 +33,6 @@ Name: `users`
 |     | years_of_experience_id | bigint          |                 |                       |
 | UQ  | email                  | text            | uq_users_email  |                       |
 |     | password_hash          | text            |                 |                       |
+
+### Posts
+Name: `posts`
