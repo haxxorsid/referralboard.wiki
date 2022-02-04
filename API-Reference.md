@@ -140,7 +140,7 @@ Updates a user details based on the user id filter.
  - yearsOfExperienceId: integer
  - email: string
  - password: string
-> POST /api/users/newuser
+> PUT /api/users/:id
 ```
 curl -d "{\"userId\":1\"firstName\": \"dummy_firstName\",\"lastName\":\"dummy_lastName\",\"currentLocation\":\"dummy_location\", \"currentComapnyId\":1, \"currentCompanyName\":\"dummy_company\",\"school\":\"dummy_school\", \"yearsOfExperience\":1, \"email\":\"dummyEmail@email.com\", \"password\":\"dummypassword\"}" 
 -H "Content-Type: application/json" 
