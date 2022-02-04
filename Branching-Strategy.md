@@ -9,4 +9,4 @@
 # Protection rules
 - Commits directly to `main` branch are not allowed.
 - Minimum 3 approvals are required to merge a PR.
-- Release branches are locked after creation (at the end of the sprint).
+- Release branches are also protected from direct commits.
