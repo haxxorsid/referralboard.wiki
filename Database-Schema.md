@@ -36,3 +36,13 @@ Name: `users`
 
 ### Posts
 Name: `posts`
+| Key | Column Name       | Type            | Constraint Name | References (if a FK)? |
+|-----|-------------------|-----------------|-----------------|-----------------------|
+| PK  | post_id           | bigint sequence | posts_pkey      |                       |
+|     | user_id           | text            |                 |                       |
+|     | target_company_id | bigint          |                 |                       |
+|     | target_position   | text            |                 |                       |
+|     | message           | text            |                 |                       |
+|     | resume            | text            |                 |                       |
+|     | job link          | text            |                 |                       |
+|     | created_at        | text            |                 |                       |
