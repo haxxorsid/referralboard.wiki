@@ -64,7 +64,9 @@ http://localhost:3000/edit-profile
 * The “School” textbox should use the `school` field value from the GET response payload.  
 * The “Years of Experience” textbox should use the `years_of_experience_id` field value from the GET response payload.  
 * The “Email Address” textbox should use the `email` field value from the GET response payload.  
-* The “Password” textbox should use the `password_hash` field value from the GET response payload.
+* The “Password” textbox should use the `password_hash` field value from the GET response payload.  
+
+The form response is used as a PUT response payload for `/edit-profile API` when the user clicks the `SAVE CHANGES` button. 
 
 ***
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
