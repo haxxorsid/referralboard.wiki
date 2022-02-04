@@ -8,5 +8,5 @@
 
 # Protection rules
 - Commits directly to `main` branch are not allowed.
+- Release branches are also protected from direct commits, like `main` branch.
 - Minimum 3 approvals are required to merge a PR.
-- Release branches are also protected from direct commits.
