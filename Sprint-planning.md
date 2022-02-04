@@ -10,7 +10,7 @@ We are using these labels:
 -  `sprint1`, `sprint2`, `sprint3`, `sprint4`
 - `easy`, `medium`, `hard`
 
-You can read their descriptions [https://github.com/haxxorsid/referralboard/issues/labels](here).
+You can read their descriptions [here](https://github.com/haxxorsid/referralboard/issues/labels).
 
 ## Creating Issues
 We are utilizing [https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository](issue template) to create issues (bugs, user-stories, epics)
