@@ -15,7 +15,7 @@ Name: `companies`
 Name: `years_of_experiences`
 | Key | Column Name                  | Type            | Constraint Name               | References (if a FK)? |
 |-----|------------------------------|-----------------|-------------------------------|-----------------------|
-| PK  | years_of_experience_id       | bigint sequence | years_of_experiencs_pkey      |                       |
+| PK  | years_of_experience_id       | bigint sequence | years_of_experiences_pkey      |                       |
 |     | description                  | text            |                               |                       |
 
 ### Users
