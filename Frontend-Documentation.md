@@ -97,7 +97,7 @@ Logout
 
 If the user has any previous posts requesting referral then these posts will be displayed to the user on the Home Page after the user logins.
 
-### Previous Post Form 
+#### Previous Post Form 
 Following information related to previous posts will be displayed on the Home Page
 
  - Target Position with Company Name
