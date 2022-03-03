@@ -2,4 +2,5 @@
 ### Frontend
 ### Backend
 
-## Integration Tests (Cypress)
+## Integration Tests
+Cypress
