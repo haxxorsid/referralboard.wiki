@@ -7,6 +7,11 @@ We create a new project board every sprint - with 4 columns: Backlog (no automat
 All columns has an automation in place - except Backlog.
 ![merge_from_ofoct](https://user-images.githubusercontent.com/13928803/156820213-4ca1cc79-242b-4958-bd3b-47601165b87e.jpg)
 
+### Description
+We document the board by naming it properly and with a date of last date of the sprint.
+![sprint_description](https://user-images.githubusercontent.com/13928803/156820510-b3e47a21-8c19-4dde-8bdf-1f95173cb2e7.jpg)
+
+
 ## Labels
 We are using these labels:
 - `user-story`
