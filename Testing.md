@@ -20,8 +20,8 @@ No extra dependencies.
 - Register User
 
 #### Run
-1. Change the directory to server: `cd server`
-2. ...
+1. Change the directory to server: `cd server\app\`
+2. to run test: go test -v
 
 ## Integration Tests
 ## Coverage
