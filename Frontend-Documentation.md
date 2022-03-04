@@ -1,5 +1,6 @@
 ### Registration page Screen
-![Registration_form_image](https://github.com/haxxorsid/referralboard/blob/main/images/user_registration.png)
+<img width="1595" alt="register" src="https://user-images.githubusercontent.com/13928803/156815451-a208e1e7-2ac3-4931-bb23-673f40424d3e.png">
+
 #### Registration form
 The Registration page take user to a HTML form for registering a new user in the system which has following fields:
 
@@ -30,7 +31,8 @@ On successful registration, the user is redirected to the user profile page. On 
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 ### Login Page Screen
-![](https://github.com/haxxorsid/referralboard/blob/main/images/user_login.png)
+<img width="1595" alt="login" src="https://user-images.githubusercontent.com/13928803/156815889-d50a2cab-5c36-4abc-9304-7afcecb11c9f.png">
+
 #### Login form
 The Login page will enable the user to login to their account by entering the following details :
 
@@ -50,7 +52,10 @@ If the user is not registered then, they can proceed to the registration form us
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 ### Edit Profile Screen
-![](https://github.com/haxxorsid/referralboard/blob/main/images/edit_profile.png)
+<img width="1647" alt="update_profile" src="https://user-images.githubusercontent.com/13928803/156815925-5849f328-7133-4ac2-9ee2-66a45e1802bb.png">
+<img width="1647" alt="update_email" src="https://user-images.githubusercontent.com/13928803/156815959-caf3caab-bf3d-45b7-a050-968d93dea832.png">
+<img width="1647" alt="update_password" src="https://user-images.githubusercontent.com/13928803/156815985-58168267-e817-483d-95b1-299dffcdb70d.png">
+
 * The API that edit user screen uses is 
 ```
 http://localhost:3000/edit-profile
@@ -72,7 +77,7 @@ The form response is used as a PUT response payload for `/edit-profile API` when
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 #### Navbar
-![](https://github.com/haxxorsid/referralboard/blob/main/images/navbar.png)
+<img width="1671" alt="navbar" src="https://user-images.githubusercontent.com/13928803/156816193-e7c57135-08eb-4d12-80a8-f97e16b94e4a.png">
 
 Home 
 * The Home in the navbar directs to the home screen using the `http://localhost:3000/home` API. 
@@ -93,7 +98,7 @@ Logout
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
 
 ### Home Page Screen
-![Registration_form_image](https://github.com/haxxorsid/referralboard/blob/main/images/user_home.png)
+<img width="1647" alt="home" src="https://user-images.githubusercontent.com/13928803/156816030-c122915b-13bd-4f1c-99e8-ebc97ac01d82.png">
 
 If the user has any previous posts requesting referral then these posts will be displayed to the user on the Home Page after the user logins.
 
