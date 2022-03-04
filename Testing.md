@@ -1,8 +1,12 @@
 ## Unit Tests
+
 ### Frontend
 #### Dependencies
 - Jest
 - Enzyme
+
+#### Coverage 
+- Register (should render heading and should render all visual elements)
 
 #### Run
 1. Change the directory to client : `cd client`
@@ -10,7 +14,13 @@
 
 ### Backend
 
+
 ## Integration Tests
+## Coverage
+- Login, Logout
+- Register
+- Navbar
+
 ### Dependencies
 - Cypress
 
