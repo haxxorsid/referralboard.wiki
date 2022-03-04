@@ -14,10 +14,13 @@
 
 ### Backend
 #### Dependencies
+No extra dependencies.
 
 #### Coverage 
 
 #### Run
+1. Change the directory to server: `cd server`
+2. ...
 
 ## Integration Tests
 ## Coverage
