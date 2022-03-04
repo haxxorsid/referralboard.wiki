@@ -6,7 +6,7 @@
 - Enzyme
 
 #### Coverage 
-- Register (should render heading and should render all visual elements)
+- Login (should render heading and should render all visual elements)
 
 #### Run
 1. Change the directory to client : `cd client`
