@@ -16,7 +16,7 @@ We document the board by naming it properly and with a date of last date of the 
 We are using these labels:
 - `user-story`
 - `epic`
-- `bug`
+- `bug`, `bugfix`
 - `test`
 - `frontend`
 - `backend`
