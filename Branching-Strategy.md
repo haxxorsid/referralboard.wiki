@@ -1,5 +1,5 @@
 # Strategy
-![Diagram](https://github.com/haxxorsid/referralboard/blob/main/images/branching_strategy.png)
+![image](https://user-images.githubusercontent.com/13928803/156826475-7279881c-5466-4e6b-81c1-c555364714d8.png)
 
 # Convention
 - Pull requests related to user Stories are raised from branches with prefix `feature/`, so the name of the branch should be `feature/<some_name>`.
