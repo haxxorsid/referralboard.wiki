@@ -17,6 +17,7 @@
 No extra dependencies.
 
 #### Coverage 
+- Register User
 
 #### Run
 1. Change the directory to server: `cd server`
@@ -25,7 +26,7 @@ No extra dependencies.
 ## Integration Tests
 ## Coverage
 - Login, Logout
-- Register
+- Register User
 - Navbar
 
 ### Dependencies
