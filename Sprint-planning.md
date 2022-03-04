@@ -28,7 +28,7 @@ We are using these labels:
 You can read their descriptions [here](https://github.com/haxxorsid/referralboard/issues/labels).
 
 ## Creating Issues
-We are utilizing [issue templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository) to create issues (bugs, user-stories, epics). Project of specific sprint is assigned.
+We are utilizing [issue templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository) to create issues (bugs, user-stories, epics). Sprint board of the current sprint is assigned as the Project.
 - **Bug** - Description, Steps to reproduce, Expected Behavior, Screenshots, Device information, Additional context, Label=`bug`. Additional labels like `frontend`, `backend`, `easy`/`medium`/`hard`, `sprintN` are assigned to them.
 - **Epic** - Description, User stories, Label=`epic`. No additional labels are assigned. No project is assigned.
 - **User story** - Description, Acceptance criteria, Label=`user-story`. Additional labels like `frontend`, `backend`, `documentation`, `planning`, `development`, `easy`/`medium`/`hard`, `sprintN` are assigned to them. Project of specific sprint is assigned.
