@@ -1,3 +1,12 @@
+## Setting up Project board
+We create a new project board every sprint - with 4 columns: Backlog (no automation), To Do, In Progress, Done.
+### Columns
+![columns](https://user-images.githubusercontent.com/13928803/156819976-185eb9f7-6c63-4034-9038-b9927c21f74c.jpeg)
+
+### Automation
+All columns has an automation in place - except Backlog.
+![merge_from_ofoct](https://user-images.githubusercontent.com/13928803/156820213-4ca1cc79-242b-4958-bd3b-47601165b87e.jpg)
+
 ## Labels
 We are using these labels:
 - `user-story`
@@ -18,13 +27,6 @@ We are utilizing [issue templates](https://docs.github.com/en/communities/using-
 - **Epic** - Description, User stories, Label=`epic`. No additional labels are assigned. No project is assigned.
 - **User story** - Description, Acceptance criteria, Label=`user-story`. Additional labels like `frontend`, `backend`, `documentation`, `planning`, `development`, `easy`/`medium`/`hard`, `sprintN` are assigned to them. Project of specific sprint is assigned.
 
-## Setting up Project board
-We create a new project board every sprint - with 4 columns: Backlog (no automation), To Do, In Progress, Done.
-### Columns
-![columns](https://user-images.githubusercontent.com/13928803/156819976-185eb9f7-6c63-4034-9038-b9927c21f74c.jpeg)
 
-### Automation
-All columns has an automation in place - except Backlog.
-![merge_from_ofoct](https://user-images.githubusercontent.com/13928803/156820213-4ca1cc79-242b-4958-bd3b-47601165b87e.jpg)
 
 
