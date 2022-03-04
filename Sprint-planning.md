@@ -17,6 +17,7 @@ We are using these labels:
 - `user-story`
 - `epic`
 - `bug`
+- `test`
 - `frontend`
 - `backend`
 - `documentation`
