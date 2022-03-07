@@ -7,7 +7,6 @@
 - At the end of the sprint, the releases are created by forking current main branch with a prefix `release/`, so the sprint1 release will be found in the branch `release/sprint`.
 
 # Protection rules
-- Commits directly to `main` branch are not allowed.
-- Release branches are also protected from direct commits, like `main` branch.
-- These are rules applied overall:
+- Commits directly to `main` and `release/*` branches are not allowed.
+- These are rules applied:
 ![Screenshot 2022-03-07 182157](https://user-images.githubusercontent.com/13928803/157134950-5a1d1be2-b6c5-41a9-a59b-c7a46bf10df5.jpg)
