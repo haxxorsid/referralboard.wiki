@@ -9,4 +9,4 @@
 # Protection rules
 - Commits directly to `main` and `release/*` branches are not allowed.
 - These are rules applied:
-![Screenshot 2022-03-07 182157](https://user-images.githubusercontent.com/13928803/157134950-5a1d1be2-b6c5-41a9-a59b-c7a46bf10df5.jpg)
+![image](https://user-images.githubusercontent.com/13928803/157135100-9157d855-f11e-4e45-ad95-2d1b91c4c774.png)
