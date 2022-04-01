@@ -116,6 +116,13 @@ Following information related to previous posts will be displayed on the Home Pa
  - Download Resume Button
 
 The user will be able to delete the post, if the user no longer wants that referral. 
+### Create Post
+<img width="1680" alt="Screen Shot 2022-04-01 at 2 20 45 PM" src="https://user-images.githubusercontent.com/32294782/161326097-efe01b2d-d44a-4440-8f39-59343c69a216.png">
+
+### 404 Page
+<img width="1680" alt="Screen Shot 2022-04-01 at 2 21 23 PM" src="https://user-images.githubusercontent.com/32294782/161326129-13ab3754-b945-42d2-b7b5-cef37ee2e824.png">
+
+
 
 ***
 [comment]: <> (--------------------------------------------------------------------------------------------------------------------------)
