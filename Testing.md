@@ -18,6 +18,9 @@ No extra dependencies.
 
 #### Coverage 
 - Register User
+- Login and Logout
+- Session Validation
+- Post fetching, creation, and deletion
 
 #### Run
 1. Change the directory to server: `cd server\app\`
