@@ -5,7 +5,8 @@ This Project is undertaken with intention to help job seekers to get referrals f
 ## Technology
 - Go
 - React (Typescript)
-- Postgres 14.1.
+- Postgres 14.1 (optional support for sqlite added).
+- Cypress for integration test.
 
 ## Problem Statement
 As we struggle to find internships, full-time employment or new opportunities at top tech companies, this website will help individual connect with other individuals for getting and/or giving referrals. The website will let user register and request referrals from professionals working in target companies, similarly, you as a professional can refer others who wish to work at your place.
@@ -17,31 +18,30 @@ As we struggle to find internships, full-time employment or new opportunities at
 ### Common actions
 - Login
 - Register
-- Create a post for requesting referral. Fields visible in the post:
-    - First name (hidden)
-    - Last name (hidden)
-    - Email (hidden)
-    - Contact (hidden)
-    - Resume (hidden)
+- Create a post for requesting referral. Fields in the post:
+    - First name
+    - Last name
+    - Email 
+    - Contact
+    - Resume Link
     - Years of Experience
-    - Current location
+    - Current geographical location
     - Current title (Student, software engineer, etc.)
     - Current organization (like university name or current company name)
     - About himself
     - Target company name
     - Target position title
-    - Job Id
-    The hidden values (firstname, lastname, ...) can be revealed/seen by potential referrers. They are hidden by default and visible once the potential referrer clicks on a "Reveal candidate" button on the post. Why? Because, in future we can limit number of candidates referrers can see per day (**enhancement**), this will help in fighting mischief or stealing data. Further **enhacement** can be limiting number of posts per day a referee can make to find referrals.
+    - Job Link
 - Authenticate using organization email
 - List all previous posts made by this user.
-- Delete post. In future, referee might be able to provide a reason of deletion as = “I received a referral” (**ehancement**).
+- Delete post.
 
 ### Actions per persona
 - Referee
     - Common actions
--	Referrer
+- Referrer
     - Common actions
-    - View posts for referrals made for this user's company.
-    - Reveal candidate button on the post.
-    - Future **enhancement**, "I referred the candidate" button on the post, this will remove the post to avoid other existing employees again referring the user.
+    - View posts by others for the referrer's company.
 
+### Enhancements
+In this MVP, we haven't covered few features. Like, email verification by sending and verifying OTP, limiting number of posts a user can create every day, a reveal button on each post to allow referrer's to view only limited number of posts (and their sensitive details like first name, last name, email, contact, resume link) every day (Avoids abuse).
