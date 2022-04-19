@@ -6,7 +6,7 @@ This Project is undertaken with intention to help job seekers to get referrals f
 - Go
 - React (Typescript)
 - Postgres 14.1 (optional support for sqlite added).
-- Cypress for integration test.
+- Cypress for integration tests.
 
 ## Problem Statement
 As we struggle to find internships, full-time employment or new opportunities at top tech companies, this website will help individual connect with other individuals for getting and/or giving referrals. The website will let user register and request referrals from professionals working in target companies, similarly, you as a professional can refer others who wish to work at your place.
