@@ -28,7 +28,7 @@ Name: `users`
 |     | location               | text            |                 |                       |
 |     | company_id             | bigint          |                 |                       |
 |     | company_name           | text            |                 |                       |
-|     | current_position       | text            |                 |                       |
+|     | position               | text            |                 |                       |
 |     | school                 | text            |                 |                       |
 | FK  | years_of_experience_id | bigint          | fk_app_users_years_of_experience |  app.years_of_experiences (id)  |
 | UQ  | email                  | text            | uq_users_email  |                       |
