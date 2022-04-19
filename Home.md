@@ -44,7 +44,7 @@ As we struggle to find internships, full-time employment or new opportunities at
     - View posts by others for the referrer's company.
 
 ### Enhancements
-In this MVP, we haven't covered few features. 
+In this MVP, we haven't covered few features. These can be the possible enhancements:
 1. Email verification by sending and verifying OTP
 2. Limiting number of posts a user can create every day
 3. Reveal button on each post to allow referrer's to view only limited number of posts (and their sensitive details like first name, last name, email, contact, resume link) every day (Avoids abuse)
