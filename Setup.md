@@ -1,7 +1,7 @@
 ## Requirements
 - Go
 - Node + NPM (also, Cypress)
-- Postgres v14.1
+- Postgres v14.1 (optional support for sqlite)
 
 ## Steps to run
 Clone this repository first.
