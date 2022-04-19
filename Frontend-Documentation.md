@@ -99,7 +99,7 @@ Logout
 
 ### Home Page Screen
 <img width="1647" alt="home" src="https://user-images.githubusercontent.com/13928803/156816030-c122915b-13bd-4f1c-99e8-ebc97ac01d82.png">
-<img width="1680" alt="Screen Shot 2022-04-01 at 2 20 58 PM" src="https://user-images.githubusercontent.com/32294782/161326225-60e5709c-ed37-4c60-b79e-ad42ac0f1982.png">
+<img width="1438" alt="Screen Shot 2022-04-19 at 12 02 27 PM" src="https://user-images.githubusercontent.com/52072732/164046812-b8dc8238-38e5-4239-894c-be5a469ea10f.png">
 
 If the user has any previous posts requesting referral then these posts will be displayed to the user on the Home Page after the user logins.
 
