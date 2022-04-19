@@ -47,7 +47,7 @@ As we struggle to find internships, full-time employment or new opportunities at
 In this MVP, we haven't covered few features. These can be the possible enhancements:
 1. Email verification by sending and verifying OTP
 2. Abuse protection:
- - Limiting number of posts a user can create every day
-- Reveal button on each post to allow referrer's to view only limited number of posts (and their sensitive details like first name, last name, email, contact, resume link) every day (Avoids abuse)
+   - Limiting number of posts a user can create every day
+   - Reveal button on each post to allow referrer's to view only limited number of posts (and their sensitive details like first name, last name, email, contact, resume link) every day (Avoids abuse)
 3. Multi-lingual support (internationalization)
 4. Complete workflows for CI/CD (currently only CI for Go has been created).
