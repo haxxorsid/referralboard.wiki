@@ -49,5 +49,5 @@ In this MVP, we haven't covered few features. These can be the possible enhancem
 2. Abuse protection:
  - Limiting number of posts a user can create every day
 - Reveal button on each post to allow referrer's to view only limited number of posts (and their sensitive details like first name, last name, email, contact, resume link) every day (Avoids abuse)
-4. Multi-lingual support (internationalization)
-5. Complete workflows for CI/CD (currently only CI for Go has been created).
+3. Multi-lingual support (internationalization)
+4. Complete workflows for CI/CD (currently only CI for Go has been created).
