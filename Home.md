@@ -18,7 +18,7 @@ As we struggle to find internships, full-time employment or new opportunities at
 ### Common actions
 - Login
 - Register
-- Create a post for requesting referral. Fields in the post:
+- Create a post for requesting referral. Fields visible in the post:
     - First name
     - Last name
     - Email 
