@@ -1,6 +1,6 @@
 ## Requirements
 - Go
-- Node + NPM (also, Cypress)
+- Node + NPM
 - Postgres v14.1 (optional support for sqlite)
 
 ## Steps to run
